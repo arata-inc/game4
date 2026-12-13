@@ -1,4 +1,8 @@
-ARENA DAS LENDAS - PROJETO ANDROID
+﻿MYTHCLASH - PROJETO ANDROID
+IDIOMA
+O jogo abre em inglês. Para mudar, abra Settings (Configurações) > Language e escolha Español ou Português.
+As teclas podem ser mudadas em Settings > Controls.
+
 
 Este projeto gera o APK do jogo. O APK nao vem pronto porque nao consegui compila-lo aqui.
 
